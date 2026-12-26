@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: PhotonServerSettings
   m_EditorClassIdentifier: 
   AppSettings:
-    AppIdRealtime: PASTE_YOUR_PUN_APP_ID_HERE
+    AppIdRealtime: 
     AppIdFusion: 
-    AppIdChat: PASTE_YOUR_CHAT_APP_ID_HERE
+    AppIdChat: 
     AppIdVoice: 
     AppVersion: 
     UseNameServer: 1
